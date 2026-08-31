@@ -1,0 +1,523 @@
+/* ================================= */
+/* MAIN PAGE */
+/* ================================= */
+
+.portfolio-page {
+
+    min-height: 100vh;
+
+    padding: 0;
+
+    background-color: #FEFCEF;
+
+    background-image: url("Protfolio.jpg");
+
+    background-size: contain;
+
+    background-position: left;
+
+    background-repeat: no-repeat;
+
+}
+
+
+/* ================================= */
+/* CSS GRID */
+/* ================================= */
+
+.portfolio-grid {
+
+    display: grid;
+
+    grid-template-columns: 35% 65%;
+
+    min-height: 100vh;
+
+    position: relative;
+
+}
+
+
+/* ================================= */
+/* LEFT SIDE */
+/* ================================= */
+
+.left-space {
+
+    min-height: 100vh;
+
+}
+
+
+/* ================================= */
+/* ABOUT CONTENT */
+/* ================================= */
+
+.about-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    /* moved slightly right */
+
+    padding: 40px 8% 40px 5%;
+
+    transform: translateY(-20px);
+
+}
+
+
+/* ================================= */
+/* HELLO TEXT */
+/* ================================= */
+
+.intro-text {
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 15px;
+
+    color: #65011E;
+
+}
+
+
+/* ================================= */
+/* NAME */
+/* ================================= */
+
+.about-content h1 {
+
+    font-size: clamp(45px, 5vw, 80px);
+
+    line-height: 1;
+
+    font-weight: 800;
+
+    color: #65011E;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* ================================= */
+/* ABOUT PARAGRAPH */
+/* ================================= */
+
+.about-description {
+
+    max-width: 600px;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    text-align: justify;
+
+    color: #65011E;
+
+    margin-bottom: 40px;
+
+}
+
+
+/* ================================= */
+/* NAVIGATION */
+/* ================================= */
+
+.portfolio-nav {
+
+    position: absolute;
+
+    top: 45px;
+
+    right: 50px;
+
+    display: flex;
+
+    gap: 25px;
+
+    z-index: 10;
+
+}
+
+
+/* ================================= */
+/* NAVIGATION LINKS */
+/* ================================= */
+
+.portfolio-nav a {
+
+    text-decoration: none;
+
+    color: #65011E;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    padding-bottom: 6px;
+
+    border-bottom: 2px solid transparent;
+
+    transition: 0.3s;
+
+}
+
+
+/* ================================= */
+/* HOVER */
+/* ================================= */
+
+.portfolio-nav a:hover {
+
+    border-bottom: 2px solid #65011E;
+
+}
+
+
+/* ================================= */
+/* ACTIVE PAGE */
+/* ================================= */
+
+.portfolio-nav a.active {
+
+    border-bottom: 2px solid #65011E;
+
+}
+
+
+/* ================================= */
+/* OTHER PAGES (Education, Skills...) */
+/* ================================= */
+
+.content-page {
+
+    min-height: 100vh;
+
+    background-color: #FEFCEF;
+
+    padding: 60px 8%;
+
+    position: relative;
+
+}
+
+
+/* ================================= */
+/* EDUCATION / SKILLS / PROJECTS BOX */
+/* ================================= */
+
+.education-box {
+
+    margin-top: 40px;
+
+    max-width: 700px;
+
+    color: #65011E;
+
+}
+
+
+.education-box h4 {
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+}
+
+
+.education-box p {
+
+    font-size: 17px;
+
+    margin-left: 30px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.education-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+}
+
+.education-item i {
+
+    font-size: 32px;
+
+    color: #65011E;
+
+}
+
+.education-item h4 {
+
+    color: #65011E;
+
+    margin-bottom: 8px;
+
+}
+
+.education-item p {
+
+    color: #65011E;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+}
+
+.education-box hr {
+
+    border: 1px solid #65011E;
+
+    opacity: 0.2;
+
+    margin: 30px 0;
+
+}
+
+
+/* =========================================================
+   JAVASCRIPT FEATURES — added below
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   LIVE CLOCK
+   Sits under the nav on every page
+--------------------------------------------------------- */
+.live-clock {
+
+    position: absolute;
+
+    top: 90px;
+
+    right: 50px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    color: #65011E;
+
+    opacity: 0.75;
+
+    font-family: monospace;
+
+}
+
+
+/* ---------------------------------------------------------
+   GREETING BUTTON (About page)
+--------------------------------------------------------- */
+.greet-btn {
+
+    background-color: #65011E;
+
+    color: #FEFCEF;
+
+    border: none;
+
+    padding: 12px 26px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+.greet-btn:hover {
+
+    opacity: 0.85;
+
+    transform: translateY(-2px);
+
+}
+
+.greet-btn:disabled {
+
+    opacity: 0.5;
+
+    cursor: default;
+
+    transform: none;
+
+}
+
+.greet-message {
+
+    margin-top: 16px;
+
+    font-size: 15px;
+
+    color: #65011E;
+
+    min-height: 22px;
+
+    font-style: italic;
+
+}
+
+
+/* ---------------------------------------------------------
+   DROPDOWN / SHOW MORE PANELS (Skills & Projects pages)
+--------------------------------------------------------- */
+.panel-toggle-btn {
+
+    margin-top: 20px;
+
+    background: transparent;
+
+    border: 2px solid #65011E;
+
+    color: #65011E;
+
+    padding: 8px 20px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+}
+
+.panel-toggle-btn:hover {
+
+    background-color: #65011E;
+
+    color: #FEFCEF;
+
+}
+
+/* ---------------------------------------------------------
+   POPUP CARD / MODAL (Skills & Projects "Show More")
+--------------------------------------------------------- */
+
+/* full-screen dark backdrop, hidden by default */
+.modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: opacity 0.3s ease;
+
+    z-index: 999;
+
+}
+
+.modal-overlay.open {
+
+    opacity: 1;
+
+    pointer-events: auto;
+
+}
+
+/* the card itself */
+.modal-card {
+
+    background: #65011E;
+
+    color: #FEFCEF;
+
+    padding: 30px 35px;
+
+    border-radius: 10px;
+
+    max-width: 420px;
+
+    width: 90%;
+
+    position: relative;
+
+    transform: translateY(-20px);
+
+    transition: transform 0.3s ease;
+
+}
+
+.modal-overlay.open .modal-card {
+
+    transform: translateY(0);
+
+}
+
+.modal-card h4 {
+
+    margin-bottom: 14px;
+
+    font-weight: bold;
+
+}
+
+.modal-card p {
+
+    line-height: 1.7;
+
+    font-size: 15px;
+
+}
+
+.modal-close {
+
+    position: absolute;
+
+    top: 8px;
+
+    right: 14px;
+
+    background: none;
+
+    border: none;
+
+    font-size: 24px;
+
+    color: #FEFCEF;
+
+    cursor: pointer;
+
+    line-height: 1;
+
+}
